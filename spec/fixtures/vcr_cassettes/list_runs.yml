@@ -1,0 +1,73 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: "<LANGSMITH_API_URL>/runs?limit=100&project_name=test_project"
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Authorization:
+      - Bearer test_api_key
+      Content-Type:
+      - application/json
+      User-Agent:
+      - Faraday v2.13.4
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+  response:
+    status:
+      code: 401
+      message: Unauthorized
+    headers:
+      Cache-Control:
+      - no-cache, no-store, no-transform, must-revalidate, private, max-age=0
+      Content-Type:
+      - application/json
+      Expires:
+      - Thu, 01 Jan 1970 00:00:00 GMT
+      Pragma:
+      - no-cache
+      Vary:
+      - Origin
+      X-Accel-Expires:
+      - '0'
+      X-Datadog-Trace-Id:
+      - 7feccbf513e6ee009f5adfb989468494
+      Date:
+      - Tue, 12 Aug 2025 01:32:14 GMT
+      Content-Length:
+      - '25'
+      Via:
+      - 1.1 google
+      Access-Control-Allow-Origin:
+      - ''
+      Access-Control-Allow-Methods:
+      - "*"
+      Access-Control-Allow-Headers:
+      - "*"
+      Access-Control-Allow-Credentials:
+      - 'true'
+      Access-Control-Expose-Headers:
+      - "*"
+      Access-Control-Max-Age:
+      - '600'
+      Content-Security-Policy:
+      - frame-ancestors 'self'; object-src 'none'
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      Timing-Allow-Origin:
+      - ''
+      X-Content-Type-Options:
+      - nosniff
+      Alt-Svc:
+      - h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+    body:
+      encoding: UTF-8
+      string: '{"error":"Unauthorized"}
+
+        '
+  recorded_at: Tue, 12 Aug 2025 01:32:14 GMT
+recorded_with: VCR 6.3.1
