@@ -4,6 +4,8 @@
 
 This gem provides a comprehensive Ruby client for [LangSmith](https://smith.langchain.com/), a platform for debugging, testing, evaluating, and monitoring LLM applications.
 
+> **Note for Rails users**: If you're looking to implement LangSmith in your Rails application, check out our [`langsmithrb_rails`](https://github.com/cdaviis/langsmithrb_rails) gem for seamless integration.
+
 [![Tests status](https://github.com/cdaviis/langsmithrb/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cdaviis/langsmithrb/actions)
 [![Gem Version](https://badge.fury.io/rb/langsmithrb.svg)](https://badge.fury.io/rb/langsmithrb)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/cdaviis/langsmithrb/blob/main/LICENSE.txt)
